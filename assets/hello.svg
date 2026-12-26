@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="26" viewBox="0 0 96 26">
+  <rect width="96" height="26" rx="6" fill="#117969"/>
+  <path d="M10 7h10q2 0 2 2v6q0 2-2 2h-6l-4 3v-3q-2 0-2-2V9q0-2 2-2ZM12 12h6" fill="none" stroke="white" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6"/>
+  <text x="30" y="17.4" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="12">Say hello</text>
+</svg>
